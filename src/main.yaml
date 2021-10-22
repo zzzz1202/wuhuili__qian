@@ -66,7 +66,7 @@ $schema: Dialog
 
     - 音频:
         姓名: Vita
-        地址: https://static.cleword.cn/uploads/89ffb262/fiG6wwcsEJNfv5mGjhjgf.mp3
+        路径: https://static.cleword.cn/uploads/89ffb262/fiG6wwcsEJNfv5mGjhjgf.mp3
 
     
     - 发言:
@@ -86,9 +86,16 @@ $schema: Dialog
         - 和我仔细再讲讲呗，让我有点准备
 
 
+
+
+
+
+
+
     - 匹配:
       - 模式: 我已经大概了解啦，跳过吧
         内容:
+        - 转到: A
         - 发言:
             谁: Vita
             说:
@@ -161,13 +168,13 @@ $schema: Dialog
         标题: 学习任务
         等级: 1   
 
-       
+
+    - 标签: A 
 
     - 发言:
-        谁: Vita
+        谁: 一鸣
         说:
-        - 大家好，我是Vita老师，很开心看见你有在坚持学习，先给你点个赞👍
-        - 在课时1中，我们已经了解了文字变现的广阔市场和可能性，不知道你现在对于用自己的写作能力尝试变现的看法如何呢？
+        - 好啦！
 
     - 单选:
         选项:
