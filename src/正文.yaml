@@ -78,13 +78,13 @@ $schema: Dialog
   内容:
 
     - 大纲:
-        标题: Part1 测一测你目前的写作水平
+        标题: Part1 关于写作，你最容易走进的两大误区
         等级: 1
       
         
 #ppt1-1
     - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/LppE13qmQVbPLUE5amra2.webp.jpeg
+        地址: https://static.cleword.cn/uploads/89ffb262/2Vml2d_jbc5rRN-I8OVVt.webp.jpeg
 
 
     - 大纲:
