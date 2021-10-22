@@ -1,0 +1,329 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 知识回顾
+  
+  脚标: true
+  
+  内容:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part1 测一测你目前的写作水平
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/5p7Ofjmzi8Ey3N0ElxmzT.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+             ####能力，决定了你努力的起点和方向。
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 只有当你了解自己的写作能力，你才能更好地规划自己在写作变现道路上的成长路径。                         
+            对齐: 居左
+        - 换行:            
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/4XWl56DhKk0C13op8zeVw.webp.jpeg
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 你可以根据自己在**【写作能力诊断问卷】**中的得分，选择真正适合你的文字变现方式。                        
+            对齐: 居左
+        - 换行:  
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/3nYHlpzaDZnS39iadl_v-.webp.jpeg
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+              ###Part2 人人都能学会的卡片写作法
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/j5pOhrdJMpwGmz39UEpt-.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 卡片写作法，能解决我们在写作上的常见问题，打通**输入——内化——输出**的闭环。
+            对齐: 居左
+        - 换行:     
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/y8UWKg-KitP1KDProijxJ.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 如果每天坚持1~3张记录卡片，可以积累知识的复利，实现指数级的成长速度。
+            对齐: 居左
+        - 换行:            
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/orwq3GRI9krD_pbjSIyPm.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ####1）卡片写什么
+            对齐: 居左
+        - 换行:
+
+        - 文本:
+            内容: 卡片只是一个容器，上面可以承载很多不同的内容。
+            对齐: 居左
+        - 换行:    
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/oVqCInDIfiFHHADKkKDWG.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: 关键不在于对原文的摘抄，而在于你自己的思考和延伸，让卡片之间产生链接。
+            对齐: 居左
+        - 换行:    
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/FymRrxa-s6zzPc4mlVrFk.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ####2）卡片怎么写
+            对齐: 居左
+        - 换行:
+
+          
+        - 文本:
+            内容: 一张卡片的写作格式需要包含下面4个要素：
+            对齐: 居左
+        - 换行:    
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/2saIo0_-CHZjjdCoxwMMx.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+             **注意事项**：卡片上的内容必须是单一、完整的内容。
+            对齐: 居左
+        - 换行:
+  
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/_W9ZmQONowU1NvOiZKEoU.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ####3）怎么从卡片到文章
+            对齐: 居左
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/bd5hIfMyuUG4rJEFMs2DF.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+ 
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/noap3yU0xYp3IzzTZ4JtF.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+   
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/r5tC7xeK4-bXGu4r4SLBn.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+  
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/t5GQsIV6L-L5EMXuidUUR.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 文本:
+            内容: 最后，你还需要对拼接完的文章进行**修改和润色**。
+            对齐: 居左
+        - 换行:   
+
+
+
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+             ###Part3 示范：如何用卡片法轻松写出书评？
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/tmn03e2L2yPjSy_Lt2Om1.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              ####1）3种基础的书评卡片
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Wf_0gl6OWrjzVLG1FxTLs.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+             **1. 概念卡**
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/R3OBmhXNPn3qL5aMMTl0N.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/DvuqU9exvIahLHggHX0-r.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              **2. 行动卡**
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Xhio_h5PwcqUZRD4wB_-i.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/fn260tZylufnf0OZgHGTn.webp.png
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              **3. 金句卡**
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/nvkn__c7BbC1o9umvomF8.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/WZ1dxWeABcMn8eGdvg02d.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+    - 故事:
+        - 布局:
+            可视宽度: 大
+        - 文本:
+            内容: |
+              ####2）将卡片写成书评
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/awm0hJ1okCgFTrMs7p_rH.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              书评文的文章结构：
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/AoTC4UP2wECTw-JFbi1CN.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              对于不同类型的书籍，可以采用不同的卡片组合方式。
+            对齐: 居左
+        - 换行:
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/Jq8pCsjgxgH9OOzrhMw5n.webp.jpeg
+            尺寸: 6
+            对齐: 居中
+        - 换行:
