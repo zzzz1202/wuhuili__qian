@@ -29,15 +29,16 @@ $schema: Dialog
       地址: https://static.cleword.cn/uploads/0f30c125/_5zMWRviOt7xADzp8FLbT.webp.JPG
 
     - 姓名: Judy  
-      地址: https://static.cleword.cn/uploads/89ffb262/IyhR8l7XO4hwbhgxvoskf.webp.jpg
-
+      地址: https://static.cleword.cn/uploads/89ffb262/-n0XvXeV2S3aDIxp8Q5Wh.webp.jpg
+      方向: right
 
     - 姓名: 小祯 
       地址: https://static.cleword.cn/uploads/89ffb262/x6JJbttS_QjYuIjsQ78nc.webp.jpg
+      方向: right
 
     - 姓名: Wayne
       地址: https://static.cleword.cn/uploads/89ffb262/ArOAatSJSIbAf1OZ9G3gr.webp.jpg
-
+      方向: right
 
 
   内容:
@@ -206,20 +207,20 @@ $schema: Dialog
         首次进入: true
 
     - 旁白: 点击上方卡片，即可回看👆
-    
+
     - 标签: A 
 
     - 发言:
         谁: 一鸣
         说:
-        - 好啦！除了每天一节的课程之外，我还给大家准备了干货满满的群分享和写作资料包，完成课程打卡后就可以找我领取啦！做好学习准备吧！
+        - 好啦！除了每天一节的课程之外，我还给大家准备了干货满满的**群分享和写作资料包**，完成课程打卡后就可以找我领取啦！做好学习准备吧！
         - 为了让你一个人的学习不孤单，在课堂上，你还会结识到许多有趣的同学，来认识下他们吧！
 
 
     - 发言:
         谁: Judy
         说:
-        - 我叫Judy，是一名35岁的二胎宝妈，没什么写作基础，想通过课程找一份能赚钱的写作兼职，或者能学会写文案带带货也可以。
+        - 我叫Judy，是一名35岁的二胎宝妈。没什么写作基础，想通过课程找一份能赚钱的写作兼职，或者能学会写文案带带货也可以。
 
     - 发言:
         谁: 小祯
@@ -229,7 +230,7 @@ $schema: Dialog
     - 发言:
         谁: Wayne
         说:
-        - 两位姐姐好！我是Wayne，是一名产品经理，平时写得还可以吧，最近在琢磨着如何建立个人IP，也想以我的个人经历为原型，写出一部代表作来。
+        - 两位姐姐好！我是Wayne，是一名产品经理。平时写得还可以吧，最近在琢磨着如何建立个人IP，也想以我的个人经历为原型，写出一部代表作来。
 
     - 发言:
         谁: 一鸣
@@ -281,7 +282,7 @@ $schema: Dialog
     - 发言:
         谁: 一鸣
         说:
-        - 当然，也别忘了社群的小伙伴也是很重要的学习资源，欢迎你在主动地我们的社群里发起探讨，分享心得，让我们共同营造一个友好互助的学习氛围！
+        - 当然，也别忘了**社群的小伙伴**也是很重要的学习资源，欢迎你主动在我们的社群里发起探讨、分享心得，让我们共同营造一个友好互助的学习氛围！
 
 
 
