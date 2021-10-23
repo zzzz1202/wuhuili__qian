@@ -335,6 +335,14 @@ $schema: Dialog
         - |
          那我想和你讲讲一个我的下属 — 石灰的成长故事。
 
+    - 卡片:
+        姓名: Vita
+        路径: 卡片2
+        标题: 成长故事
+        描述: 石灰的写作成长之旅
+
+    - 旁白: 点击上方卡片，即可回看👆
+
     - 图片:
         地址: https://static.cleword.cn/uploads/89ffb262/3sFQ9e1uyQejRB0GWDlmQ.webp.jpeg
 
