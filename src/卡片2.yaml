@@ -97,12 +97,6 @@ $schema: Slideshow
         - 文本:
             内容: |
               ###第三章  坚持就能迎来曙光
-            对齐: 居左
-        - 换行:
-
-        - 图片:
-            路径: https://static.cleword.cn/uploads/89ffb262/mE10Db8_CbtwkezovRhvI.webp.jpeg
-            尺寸: 7
             对齐: 居中
         - 换行:
 
@@ -115,6 +109,18 @@ $schema: Slideshow
             内容: 转正那天，我让她把自己的经历写出来发在公众号上，她写了一篇将近4000字的长文，获得了许多好评，也激励了许多学员。
             对齐: 居左
         - 换行:  
+
+        - 图片:
+            路径: https://static.cleword.cn/uploads/89ffb262/mE10Db8_CbtwkezovRhvI.webp.jpeg
+            尺寸: 7
+            对齐: 居中
+        - 换行:
+
+        - 文本:
+            内容: |
+              （引起大家的共鸣）
+            对齐: 居中
+        - 换行:
 
         - 文本:
             内容: 如今将近10个月过去了，现在的她已经能独立进行课程生产，管理项目，还能指导实习生内容输出。
