@@ -555,7 +555,7 @@ $schema: Dialog
 
 
     - 图片:
-        地址: https://static.cleword.cn/uploads/89ffb262/S8ixjBM_arew06Bgcl08g.webp.jpeg
+        地址: https://static.cleword.cn/uploads/89ffb262/eJ7PWrLDd4NWkVC1RIfe6.webp.jpeg
 
 
 
@@ -1348,8 +1348,8 @@ $schema: Dialog
 
     - 发言:
         谁: Vita
-        说:
-        -  商单即需求方雇佣你提供文字服务，通常是代笔或者润色。事实上，一切你能想到的文字内容，背后都可能是写手在代劳。
+        说: |
+          -  商单，即需求方雇佣你提供文字服务，通常是代笔或者润色。事实上，一切你能想到的文字内容，背后都可能是写手在代劳。
         - 去万能的淘宝搜搜「写手工作室」，就知道写手的业务范围有多广了。
 
 
